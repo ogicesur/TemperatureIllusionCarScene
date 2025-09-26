@@ -1,0 +1,1000 @@
+Using pre-set license
+Built from '2022.3/staging' branch; Version is '2022.3.26f1 (ec6cd8118806) revision 15494360'; Using compiler version '192829333'; Build Type 'Release'
+OS: 'Windows 11  (10.0.26100) 64bit Professional' Language: 'en' Physical Memory: 32694 MB
+BatchMode: 1, IsHumanControllingUs: 0, StartBugReporterOnCrash: 0, Is64bit: 1, IsPro: 1
+
+COMMAND LINE ARGUMENTS:
+C:\Program Files\Unity\Hub\Editor\2022.3.26f1\Editor\Unity.exe
+-adb2
+-batchMode
+-noUpm
+-name
+AssetImportWorker8
+-projectPath
+C:/Users/oguzh/Documents/GitHub/carScene/temperature-illusion-car-scene/CarDemo
+-logFile
+Logs/AssetImportWorker8.log
+-srvPort
+57664
+Successfully changed project path to: C:/Users/oguzh/Documents/GitHub/carScene/temperature-illusion-car-scene/CarDemo
+C:/Users/oguzh/Documents/GitHub/carScene/temperature-illusion-car-scene/CarDemo
+[UnityMemory] Configuration Parameters - Can be set up in boot.config
+    "memorysetup-bucket-allocator-granularity=16"
+    "memorysetup-bucket-allocator-bucket-count=8"
+    "memorysetup-bucket-allocator-block-size=33554432"
+    "memorysetup-bucket-allocator-block-count=8"
+    "memorysetup-main-allocator-block-size=16777216"
+    "memorysetup-thread-allocator-block-size=16777216"
+    "memorysetup-gfx-main-allocator-block-size=16777216"
+    "memorysetup-gfx-thread-allocator-block-size=16777216"
+    "memorysetup-cache-allocator-block-size=4194304"
+    "memorysetup-typetree-allocator-block-size=2097152"
+    "memorysetup-profiler-bucket-allocator-granularity=16"
+    "memorysetup-profiler-bucket-allocator-bucket-count=8"
+    "memorysetup-profiler-bucket-allocator-block-size=33554432"
+    "memorysetup-profiler-bucket-allocator-block-count=8"
+    "memorysetup-profiler-allocator-block-size=16777216"
+    "memorysetup-profiler-editor-allocator-block-size=1048576"
+    "memorysetup-temp-allocator-size-main=16777216"
+    "memorysetup-job-temp-allocator-block-size=2097152"
+    "memorysetup-job-temp-allocator-block-size-background=1048576"
+    "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
+    "memorysetup-allocator-temp-initial-block-size-main=262144"
+    "memorysetup-allocator-temp-initial-block-size-worker=262144"
+    "memorysetup-temp-allocator-size-background-worker=32768"
+    "memorysetup-temp-allocator-size-job-worker=262144"
+    "memorysetup-temp-allocator-size-preload-manager=33554432"
+    "memorysetup-temp-allocator-size-nav-mesh-worker=65536"
+    "memorysetup-temp-allocator-size-audio-worker=65536"
+    "memorysetup-temp-allocator-size-cloud-worker=32768"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gfx=262144"
+Player connection [46256] Host "[IP] 192.168.0.149 [Port] 0 [Flags] 2 [Guid] 1004029893 [EditorId] 1004029893 [Version] 1048832 [Id] WindowsEditor(7,OgicesurPC) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" joined multi-casting on [225.0.0.222:54997]...
+
+Player connection [46256] Host "[IP] 192.168.0.149 [Port] 0 [Flags] 2 [Guid] 1004029893 [EditorId] 1004029893 [Version] 1048832 [Id] WindowsEditor(7,OgicesurPC) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" joined alternative multi-casting on [225.0.0.222:34997]...
+
+[Physics::Module] Initialized MultithreadedJobDispatcher with 15 workers.
+Refreshing native plugins compatible for Editor in 53.22 ms, found 17 plugins.
+Preloading 1 native plugins for Editor in 0.65 ms.
+Initialize engine version: 2022.3.26f1 (ec6cd8118806)
+[Subsystems] Discovering subsystems at path C:/Program Files/Unity/Hub/Editor/2022.3.26f1/Editor/Data/Resources/UnitySubsystems
+[Subsystems] Discovering subsystems at path C:/Users/oguzh/Documents/GitHub/carScene/temperature-illusion-car-scene/CarDemo/Assets
+GfxDevice: creating device client; threaded=0; jobified=0
+Direct3D:
+    Version:  Direct3D 11.0 [level 11.1]
+    Renderer: NVIDIA GeForce RTX 5070 Ti (ID=0x2c05)
+    Vendor:   NVIDIA
+    VRAM:     15907 MB
+    Driver:   32.0.15.7680
+Initialize mono
+Mono path[0] = 'C:/Program Files/Unity/Hub/Editor/2022.3.26f1/Editor/Data/Managed'
+Mono path[1] = 'C:/Program Files/Unity/Hub/Editor/2022.3.26f1/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-win32'
+Mono config path = 'C:/Program Files/Unity/Hub/Editor/2022.3.26f1/Editor/Data/MonoBleedingEdge/etc'
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56268
+Begin MonoManager ReloadAssembly
+Registering precompiled unity dll's ...
+Register platform support module: C:/Program Files/Unity/Hub/Editor/2022.3.26f1/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/UnityEditor.WindowsStandalone.Extensions.dll
+Registered in 0.007602 seconds.
+- Loaded All Assemblies, in  0.320 seconds
+Native extension for WindowsStandalone target not found
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  0.244 seconds
+Domain Reload Profiling: 563ms
+	BeginReloadAssembly (104ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (0ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (1ms)
+	RebuildCommonClasses (30ms)
+	RebuildNativeTypeToScriptingClass (9ms)
+	initialDomainReloadingComplete (55ms)
+	LoadAllAssembliesAndSetupDomain (120ms)
+		LoadAssemblies (102ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (119ms)
+			TypeCache.Refresh (118ms)
+				TypeCache.ScanAssembly (104ms)
+			ScanForSourceGeneratedMonoScriptInfo (0ms)
+			ResolveRequiredComponents (1ms)
+	FinalizeReload (245ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (194ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (8ms)
+			SetLoadedEditorAssemblies (7ms)
+			RefreshPlugins (0ms)
+			BeforeProcessingInitializeOnLoad (2ms)
+			ProcessInitializeOnLoadAttributes (136ms)
+			ProcessInitializeOnLoadMethodAttributes (41ms)
+			AfterProcessingInitializeOnLoad (0ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (0ms)
+========================================================================
+Worker process is ready to serve import requests
+Begin MonoManager ReloadAssembly
+- Loaded All Assemblies, in  0.882 seconds
+Refreshing native plugins compatible for Editor in 26.82 ms, found 17 plugins.
+Native extension for WindowsStandalone target not found
+Package Manager log level set to [2]
+[Package Manager] Server::EnsureServerProcessIsRunning -- launch failed, reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] UpmClient::Send -- Unable to send message (not connected to UPM process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+[Package Manager] Server::EnsureServerProcessIsRunning -- launch failed, reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] UpmClient::Send -- Unable to send message (not connected to UPM process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+System.Reflection.TargetInvocationException: Exception has been thrown by the target of an invocation. ---> System.NullReferenceException: Object reference not set to an instance of an object
+  at Unity.XR.Oculus.OculusLoader.AssetPathToAbsolutePath (System.String assetPath) [0x00040] in .\Library\PackageCache\com.unity.xr.oculus@4.2.0\Runtime\OculusLoader.cs:298 
+  at Unity.XR.Oculus.OculusLoader.EditorLoadOVRPlugin () [0x0008c] in .\Library\PackageCache\com.unity.xr.oculus@4.2.0\Runtime\OculusLoader.cs:283 
+  at (wrapper managed-to-native) System.Reflection.RuntimeMethodInfo.InternalInvoke(System.Reflection.RuntimeMethodInfo,object,object[],System.Exception&)
+  at System.Reflection.RuntimeMethodInfo.Invoke (System.Object obj, System.Reflection.BindingFlags invokeAttr, System.Reflection.Binder binder, System.Object[] parameters, System.Globalization.CultureInfo culture) [0x0006a] in <b11ba2a8fbf24f219f7cc98532a11304>:0 
+   --- End of inner exception stack trace ---
+  at System.Reflection.RuntimeMethodInfo.Invoke (System.Object obj, System.Reflection.BindingFlags invokeAttr, System.Reflection.Binder binder, System.Object[] parameters, System.Globalization.CultureInfo culture) [0x00083] in <b11ba2a8fbf24f219f7cc98532a11304>:0 
+  at System.Reflection.MethodBase.Invoke (System.Object obj, System.Object[] parameters) [0x00000] in <b11ba2a8fbf24f219f7cc98532a11304>:0 
+  at UnityEditor.EditorAssemblies.ProcessInitializeOnLoadMethodAttributes () [0x000a5] in <8a5cd56eb1bb450ba65aa5485166bfb3>:0 
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:LogError (object)
+UnityEditor.EditorAssemblies:ProcessInitializeOnLoadMethodAttributes ()
+
+Mono: successfully reloaded assembly
+[Package Manager] Server::EnsureServerProcessIsRunning -- launch failed, reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] UpmClient::Send -- Unable to send message (not connected to UPM process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+[Package Manager] Server::EnsureServerProcessIsRunning -- launch failed, reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] UpmClient::Send -- Unable to send message (not connected to UPM process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+- Finished resetting the current domain, in  0.939 seconds
+Domain Reload Profiling: 1814ms
+	BeginReloadAssembly (144ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (6ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (19ms)
+	RebuildCommonClasses (29ms)
+	RebuildNativeTypeToScriptingClass (9ms)
+	initialDomainReloadingComplete (33ms)
+	LoadAllAssembliesAndSetupDomain (661ms)
+		LoadAssemblies (442ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (308ms)
+			TypeCache.Refresh (245ms)
+				TypeCache.ScanAssembly (227ms)
+			ScanForSourceGeneratedMonoScriptInfo (42ms)
+			ResolveRequiredComponents (18ms)
+	FinalizeReload (939ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (748ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (6ms)
+			SetLoadedEditorAssemblies (4ms)
+			RefreshPlugins (0ms)
+			BeforeProcessingInitializeOnLoad (113ms)
+			ProcessInitializeOnLoadAttributes (502ms)
+			ProcessInitializeOnLoadMethodAttributes (116ms)
+			AfterProcessingInitializeOnLoad (7ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (5ms)
+Launched and connected shader compiler UnityShaderCompiler.exe after 0.04 seconds
+Refreshing native plugins compatible for Editor in 38.35 ms, found 17 plugins.
+Preloading 1 native plugins for Editor in 0.14 ms.
+Unloading 8019 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 158 unused Assets / (2.2 MB). Loaded Objects now: 8567.
+Memory consumption went from 313.0 MB to 310.8 MB.
+Total: 9.235600 ms (FindLiveObjects: 1.201100 ms CreateObjectMapping: 0.480800 ms MarkObjects: 5.929200 ms  DeleteObjects: 1.623700 ms)
+
+AssetImportParameters requested are different than current active one (requested -> active):
+  custom:container-demuxer-ogg: 62fdf1f143b41e24485cea50d1cbac27 -> 
+  custom:framework-win-MediaFoundation: 216162199b28c13a410421893ffa2e32 -> 
+  custom:container-muxer-webm: aa71ff27fc2769a1b78a27578f13a17b -> 
+  custom:video-decoder-webm-vp8: 9c59270c3fd7afecdb556c50c9e8de78 -> 
+  custom:SearchIndexIgnoredProperties: e643bd26f0fe6173181afceb89e7c659 -> 
+  custom:AudioImporter_EditorPlatform: d09bf68614088b80899f8185d706f6e7 -> 
+  custom:audio-decoder-ogg-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:audio-encoder-webm-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:video-codec-MediaFoundation-h265: 746d11721c4dcdbdad8f713fa42b33f4 -> 
+  custom:video-decoder-ogg-theora: a1e56fd34408186e4bbccfd4996cb3dc -> 
+  custom:CustomObjectIndexerAttribute: 72b91833f83ae208fae7752999fa3104 -> 
+  custom:container-demuxer-webm: 4f35f7cbe854078d1ac9338744f61a02 -> 
+  custom:scripting/monoscript/fileName/KeepPositionZero.cs: 0a1ff65cf8f9ec0d4fba976ce64d484b -> 
+  custom:video-encoder-webm-vp8: eb34c28f22e8b96e1ab97ce403110664 -> 
+========================================================================
+Received Import Request.
+  Time since last request: 1539314.259450 seconds.
+  path: Assets/Samples/XR Interaction Toolkit/3.1.2/Starter Assets/DemoSceneAssets/Sprites/Checkmark.png
+  artifactKey: Guid(db3e7b7c8db355e499429545071a0321) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Samples/XR Interaction Toolkit/3.1.2/Starter Assets/DemoSceneAssets/Sprites/Checkmark.png using Guid(db3e7b7c8db355e499429545071a0321) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'fea8fca126d7bddfc53d0a9e6a7fdf63') in 0.149795 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time since last request: 0.000868 seconds.
+  path: Assets/VRTemplateAssets/Sprites/UI/Circle_60x60 Outline.png
+  artifactKey: Guid(7edfa9a28dcc4584ba5194e74c74f93c) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/VRTemplateAssets/Sprites/UI/Circle_60x60 Outline.png using Guid(7edfa9a28dcc4584ba5194e74c74f93c) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '4e7ed0c9ffbe3f6acdd4f9bf50c674a7') in 0.022142 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time since last request: 0.747496 seconds.
+  path: Assets/VRTemplateAssets/Sprites/UI/Circle_60x60 Outline 4.png
+  artifactKey: Guid(ac11a0f708f466246a121e038d4b6755) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/VRTemplateAssets/Sprites/UI/Circle_60x60 Outline 4.png using Guid(ac11a0f708f466246a121e038d4b6755) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '26694573c487b863c9d6fd5abb2fa3f6') in 0.012179 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time since last request: 0.216716 seconds.
+  path: Assets/VRTemplateAssets/Sprites/UI/Circle_60x60_Vertical.png
+  artifactKey: Guid(83d67d78424a7e24fa4bef36e1e32541) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/VRTemplateAssets/Sprites/UI/Circle_60x60_Vertical.png using Guid(83d67d78424a7e24fa4bef36e1e32541) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '0f0149788328e122fe03d5a47814c9c2') in 0.007492 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time since last request: 0.322158 seconds.
+  path: Assets/UnityTechnologies/HMITemplate/Sprites/HVAC/CircleShadow.png
+  artifactKey: Guid(ea178f0ea6ffe29468ad0f1ee6390f9b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/UnityTechnologies/HMITemplate/Sprites/HVAC/CircleShadow.png using Guid(ea178f0ea6ffe29468ad0f1ee6390f9b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '8756be63de3db2f5bd9e3d622d5d863f') in 0.036056 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 60
+========================================================================
+Received Import Request.
+  Time since last request: 0.020679 seconds.
+  path: Assets/UnityTechnologies/HMITemplate/Sprites/Shared/Map/cityblocks.png
+  artifactKey: Guid(582ffa3f6c6686544866754b6677bc95) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/UnityTechnologies/HMITemplate/Sprites/Shared/Map/cityblocks.png using Guid(582ffa3f6c6686544866754b6677bc95) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '6ac095c2f278126d9fc4691c00d572f1') in 0.036565 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time since last request: 0.346316 seconds.
+  path: Assets/UnityTechnologies/HMITemplate/Sprites/Shared/Map/citymap_outlines.tga
+  artifactKey: Guid(5393c592e9f8f9c46a58749dc44e5f59) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/UnityTechnologies/HMITemplate/Sprites/Shared/Map/citymap_outlines.tga using Guid(5393c592e9f8f9c46a58749dc44e5f59) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '4d1b715a27398b76880243040d7de9c6') in 0.047045 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time since last request: 0.310161 seconds.
+  path: Assets/Gizmos/HMI/Vehicles/Data/ClockData Icon.png
+  artifactKey: Guid(1c885461c98b9df4ba06efe7bb80daaf) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Gizmos/HMI/Vehicles/Data/ClockData Icon.png using Guid(1c885461c98b9df4ba06efe7bb80daaf) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'fdc9c5dc30c5cbe2ecd4124a4e74267b') in 0.012525 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time since last request: 0.194245 seconds.
+  path: Assets/UnityTechnologies/HMITemplate/Sprites/Cluster/Lines/ClusterFrameLine.tga
+  artifactKey: Guid(26dc7da50e4d2784b884bc868453ca2f) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/UnityTechnologies/HMITemplate/Sprites/Cluster/Lines/ClusterFrameLine.tga using Guid(26dc7da50e4d2784b884bc868453ca2f) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'd4c3739d6c7423b8c508657a79c15ba6') in 0.018639 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time since last request: 0.382813 seconds.
+  path: Assets/UnityTechnologies/HMITemplate/Sprites/Cluster/Lines/ClusterInnerTopLine.tga
+  artifactKey: Guid(0b9b0980656ad9342928df600316fc5b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/UnityTechnologies/HMITemplate/Sprites/Cluster/Lines/ClusterInnerTopLine.tga using Guid(0b9b0980656ad9342928df600316fc5b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'c9fa03ab621d3361940b86d6f91d7ea5') in 0.013872 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time since last request: 0.444358 seconds.
+  path: Assets/UnityTechnologies/HMITemplate/Sprites/Cluster/Lines/ClusterOuterLineTop.tga
+  artifactKey: Guid(4aeabdb2f3b3608429445f7f55c8fc8e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/UnityTechnologies/HMITemplate/Sprites/Cluster/Lines/ClusterOuterLineTop.tga using Guid(4aeabdb2f3b3608429445f7f55c8fc8e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '628fd169bb6ef77d7d551aa95a8938d8') in 0.011353 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time since last request: 0.444869 seconds.
+  path: Assets/VRTemplateAssets/Sprites/CoachingCards/Coaching Step 3.png
+  artifactKey: Guid(a89d91b09ecb0164ab9d892915bfa299) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/VRTemplateAssets/Sprites/CoachingCards/Coaching Step 3.png using Guid(a89d91b09ecb0164ab9d892915bfa299) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '37bcb022b4eadf441b300fecacd60a9a') in 0.014492 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time since last request: 0.330854 seconds.
+  path: Assets/VRTemplateAssets/Sprites/CoachingCards/Coaching Step 6.png
+  artifactKey: Guid(7e45b5b7749d93e4baa70a7908635dcc) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/VRTemplateAssets/Sprites/CoachingCards/Coaching Step 6.png using Guid(7e45b5b7749d93e4baa70a7908635dcc) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '5190e78dfac8da7c95d159663a8413ce') in 0.014920 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time since last request: 0.349945 seconds.
+  path: Assets/UnityTechnologies/HMITemplate/Sprites/Cluster/ADAS/DotGrid.tga
+  artifactKey: Guid(9a77882675432d3438d000c739faf82b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/UnityTechnologies/HMITemplate/Sprites/Cluster/ADAS/DotGrid.tga using Guid(9a77882675432d3438d000c739faf82b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '53e0f588bde99b00254b6b286ddfc93c') in 0.024290 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 62
+========================================================================
+Received Import Request.
+  Time since last request: 0.021830 seconds.
+  path: Assets/Gizmos/HMI/Vehicles/Data/ElectricVehicleData Icon.png
+  artifactKey: Guid(df7fb47a0aa5484469e60ea1322d83ac) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Gizmos/HMI/Vehicles/Data/ElectricVehicleData Icon.png using Guid(df7fb47a0aa5484469e60ea1322d83ac) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'ea31da641d6ed3420a9a3d764bffd55f') in 0.011287 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time since last request: 0.384214 seconds.
+  path: Assets/Gizmos/HMI/Vehicles/Data/EngineData Icon.png
+  artifactKey: Guid(5635a28a350ac1547b23121029da28c5) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Gizmos/HMI/Vehicles/Data/EngineData Icon.png using Guid(5635a28a350ac1547b23121029da28c5) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'c40b5b62a05dc1fc5844fec8c93cc912') in 0.012807 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time since last request: 0.262777 seconds.
+  path: Assets/UnityTechnologies/HMITemplate/Sprites/IVI/ContactsScreen/Face3.png
+  artifactKey: Guid(4afdbf15aa25b9948acd823f2f88a27b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/UnityTechnologies/HMITemplate/Sprites/IVI/ContactsScreen/Face3.png using Guid(4afdbf15aa25b9948acd823f2f88a27b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'b890ae8d282842630c598ea7d69a4163') in 0.072171 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 161
+========================================================================
+Received Import Request.
+  Time since last request: 0.194703 seconds.
+  path: Assets/UnityTechnologies/HMITemplate/Sprites/IVI/ContactsScreen/Face6.png
+  artifactKey: Guid(dd19b5ca08bafde489ce6439b4e56781) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/UnityTechnologies/HMITemplate/Sprites/IVI/ContactsScreen/Face6.png using Guid(dd19b5ca08bafde489ce6439b4e56781) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '02dd304c3cd0d864b31a067efaccae6b') in 0.039771 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 161
+========================================================================
+Received Import Request.
+  Time since last request: 0.411538 seconds.
+  path: Assets/UnityTechnologies/HMITemplate/Sprites/HVAC/FanSpeed_SpeedIndicator_Left.png
+  artifactKey: Guid(68ab4637b9726404ab80ac0805eb94bb) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/UnityTechnologies/HMITemplate/Sprites/HVAC/FanSpeed_SpeedIndicator_Left.png using Guid(68ab4637b9726404ab80ac0805eb94bb) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'f9a806018023b23e3fefa195c816bccf') in 0.021710 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 60
+========================================================================
+Received Import Request.
+  Time since last request: 0.033152 seconds.
+  path: Assets/UnityTechnologies/HMITemplate/Sprites/HVAC/FanSpeedIcon_Left_Highlight.png
+  artifactKey: Guid(31ec556e50abbea4780ea484aa7f492c) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/UnityTechnologies/HMITemplate/Sprites/HVAC/FanSpeedIcon_Left_Highlight.png using Guid(31ec556e50abbea4780ea484aa7f492c) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '45134a03d816049effb29046025d2a54') in 0.021225 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 60
+========================================================================
+Received Import Request.
+  Time since last request: 0.520461 seconds.
+  path: Assets/Samples/XR Interaction Toolkit/3.1.2/Starter Assets/DemoSceneAssets/Sprites/Forward.png
+  artifactKey: Guid(f8ecc54972abacc46a93f671b0602139) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Samples/XR Interaction Toolkit/3.1.2/Starter Assets/DemoSceneAssets/Sprites/Forward.png using Guid(f8ecc54972abacc46a93f671b0602139) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'ff4cf2a137ce20a1b385dcfb03102301') in 0.016295 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time since last request: 0.226075 seconds.
+  path: Assets/UnityTechnologies/HMITemplate/Sprites/HVAC/FrameMask.png
+  artifactKey: Guid(1bee0c52f791b394e92dd96e7c17cfb9) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/UnityTechnologies/HMITemplate/Sprites/HVAC/FrameMask.png using Guid(1bee0c52f791b394e92dd96e7c17cfb9) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '4cc03576c8e74023c9f9f2b7c00a81ad') in 0.017690 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time since last request: 0.620771 seconds.
+  path: Assets/UnityTechnologies/HMITemplate/Sprites/IVI/MediaPlayer/GhostReflectionLayeredBehindReflection.png
+  artifactKey: Guid(08281eef40662c145a4bc99245315cd7) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/UnityTechnologies/HMITemplate/Sprites/IVI/MediaPlayer/GhostReflectionLayeredBehindReflection.png using Guid(08281eef40662c145a4bc99245315cd7) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '575e441544e098a808584073f3bbab2f') in 0.036084 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 161
+========================================================================
+Received Import Request.
+  Time since last request: 0.042966 seconds.
+  path: Assets/Gizmos/HMI/Vehicles/Data/HeatingData Icon.png
+  artifactKey: Guid(ead38782d1eaac94ea124d4841fefb77) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Gizmos/HMI/Vehicles/Data/HeatingData Icon.png using Guid(ead38782d1eaac94ea124d4841fefb77) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'a960f5e1cf0ec887a262e54f034b6400') in 0.012638 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time since last request: 0.641310 seconds.
+  path: Assets/SteamVR/InteractionSystem/Hints/Textures/HintBackground.png
+  artifactKey: Guid(5697c26ee2ef0c848996640f6a3d3432) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/SteamVR/InteractionSystem/Hints/Textures/HintBackground.png using Guid(5697c26ee2ef0c848996640f6a3d3432) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '82997792e95b9e08403ceaeba5d03a98') in 0.012126 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time since last request: 0.010062 seconds.
+  path: Assets/Gizmos/HMI/Vehicles/Data/HVACData Icon.png
+  artifactKey: Guid(3a03dcdaf27f0e741aa0bfa044992c3d) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Gizmos/HMI/Vehicles/Data/HVACData Icon.png using Guid(3a03dcdaf27f0e741aa0bfa044992c3d) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '0f5e5910c42dd7d02cb752c6be2b624d') in 0.012200 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time since last request: 0.716625 seconds.
+  path: Assets/UnityTechnologies/HMITemplate/Sprites/Cluster/Icons/IconAirbags.tga
+  artifactKey: Guid(54929817a63fb434fa992d6796abf3c1) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/UnityTechnologies/HMITemplate/Sprites/Cluster/Icons/IconAirbags.tga using Guid(54929817a63fb434fa992d6796abf3c1) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '098f60be9bdb1800160b867c1d5f4f89') in 0.019183 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 62
+========================================================================
+Received Import Request.
+  Time since last request: 0.392050 seconds.
+  path: Assets/UnityTechnologies/HMITemplate/Sprites/Cluster/Icons/IconCarDoorsWarning.tga
+  artifactKey: Guid(7d5fdf10ee9cb4d4c97b6a91b5276c1d) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/UnityTechnologies/HMITemplate/Sprites/Cluster/Icons/IconCarDoorsWarning.tga using Guid(7d5fdf10ee9cb4d4c97b6a91b5276c1d) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'd2367fb1e488d53e388a0d48b0570ef1') in 0.019786 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 62
+========================================================================
+Received Import Request.
+  Time since last request: 0.644788 seconds.
+  path: Assets/UnityTechnologies/HMITemplate/Sprites/Cluster/Icons/IconFogLight.tga
+  artifactKey: Guid(0b240526604e22f43a05eba8f2c7be29) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/UnityTechnologies/HMITemplate/Sprites/Cluster/Icons/IconFogLight.tga using Guid(0b240526604e22f43a05eba8f2c7be29) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '107ce8df94475d7183f4611e5f62c249') in 0.020338 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 62
+========================================================================
+Received Import Request.
+  Time since last request: 0.362034 seconds.
+  path: Assets/UnityTechnologies/HMITemplate/Sprites/Cluster/Icons/IconParkingBreakFault.tga
+  artifactKey: Guid(ba7974cb85b020546b7c220e9405ffb1) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/UnityTechnologies/HMITemplate/Sprites/Cluster/Icons/IconParkingBreakFault.tga using Guid(ba7974cb85b020546b7c220e9405ffb1) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '7651d130bddeca7f0edec03a0f1748ec') in 0.018758 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 62
+========================================================================
+Received Import Request.
+  Time since last request: 0.417255 seconds.
+  path: Assets/UnityTechnologies/HMITemplate/Sprites/Cluster/Left/Battery/Iconshadow.tga
+  artifactKey: Guid(569ccb994e2a9004d93fe03f92b09ae7) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/UnityTechnologies/HMITemplate/Sprites/Cluster/Left/Battery/Iconshadow.tga using Guid(569ccb994e2a9004d93fe03f92b09ae7) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'e9cb010e0dd379125b5071ba89539ff5') in 0.019367 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 62
+========================================================================
+Received Import Request.
+  Time since last request: 0.392505 seconds.
+  path: Assets/UnityTechnologies/HMITemplate/Sprites/Cluster/Right/Graph/IndicatorLineGradient.tga
+  artifactKey: Guid(551cd0e36333df9438e7137f2527e59a) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/UnityTechnologies/HMITemplate/Sprites/Cluster/Right/Graph/IndicatorLineGradient.tga using Guid(551cd0e36333df9438e7137f2527e59a) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'c72fd3941c3681bd65c6f87d2222318c') in 0.013331 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time since last request: 0.133968 seconds.
+  path: Assets/VRTemplateAssets/Sprites/UI/Joystick Segment.png
+  artifactKey: Guid(54baed6400621ff4b8670b6116af054e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/VRTemplateAssets/Sprites/UI/Joystick Segment.png using Guid(54baed6400621ff4b8670b6116af054e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '79b6c78f18eee83ab6e955158c6503d9') in 0.014478 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time since last request: 0.360540 seconds.
+  path: Assets/Samples/XR Interaction Toolkit/3.1.2/Starter Assets/DemoSceneAssets/Sprites/LegibilityMask.png
+  artifactKey: Guid(a85d80c1edb5d2f458d42e79f78055b9) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Samples/XR Interaction Toolkit/3.1.2/Starter Assets/DemoSceneAssets/Sprites/LegibilityMask.png using Guid(a85d80c1edb5d2f458d42e79f78055b9) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '53d30e38d2e8afa44787930b9ceb3a0b') in 0.016702 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time since last request: 0.005572 seconds.
+  path: Assets/UnityTechnologies/HMITemplate/Sprites/IVI/MediaPlayer/LineBelowAlbumArtAboveScrubStartingReflection.png
+  artifactKey: Guid(7e4a0bfddf94d1442bb176632c787f38) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/UnityTechnologies/HMITemplate/Sprites/IVI/MediaPlayer/LineBelowAlbumArtAboveScrubStartingReflection.png using Guid(7e4a0bfddf94d1442bb176632c787f38) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '1b9d459aa65adf999c95f1da3d2c365d') in 0.033611 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 161
+========================================================================
+Received Import Request.
+  Time since last request: 0.222947 seconds.
+  path: Assets/EasyRoads3D/textures/editor/m_header.png
+  artifactKey: Guid(16ef664a0f7023c4a94fa58f50bf2899) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/EasyRoads3D/textures/editor/m_header.png using Guid(16ef664a0f7023c4a94fa58f50bf2899) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '7130fcda8880ce777e75d0e7b77cea07') in 0.015357 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time since last request: 0.321090 seconds.
+  path: Assets/EasyRoads3D/textures/editor/m_road.png
+  artifactKey: Guid(46e81e5d2c8b2144582558b65e45db86) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/EasyRoads3D/textures/editor/m_road.png using Guid(46e81e5d2c8b2144582558b65e45db86) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'b3a20b266be5069a0608dbf94f3d7570') in 0.014582 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time since last request: 0.146675 seconds.
+  path: Assets/EasyRoads3D/textures/editor/m_settings.png
+  artifactKey: Guid(b2f9adc22d0fa0647880b18b89bf0872) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/EasyRoads3D/textures/editor/m_settings.png using Guid(b2f9adc22d0fa0647880b18b89bf0872) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'efd849c8e00e1a67887ab5bafc086c8c') in 0.014238 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time since last request: 0.653821 seconds.
+  path: Assets/UnityTechnologies/HMITemplate/Sprites/IVI/ChargingScreen/ChargebarMask.png
+  artifactKey: Guid(be35d7352c866b449acea1166c77a2d3) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/UnityTechnologies/HMITemplate/Sprites/IVI/ChargingScreen/ChargebarMask.png using Guid(be35d7352c866b449acea1166c77a2d3) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'aaf2f19f77f6eaedf0e3b698697b12bc') in 0.046531 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 161
+========================================================================
+Received Import Request.
+  Time since last request: 1.675053 seconds.
+  path: Assets/UnityTechnologies/HMITemplate/Sprites/HVAC/MinusIcon_Default.png
+  artifactKey: Guid(27b17e02b3f781646af597b333d487f6) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/UnityTechnologies/HMITemplate/Sprites/HVAC/MinusIcon_Default.png using Guid(27b17e02b3f781646af597b333d487f6) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '226326739ccae32fd307ffc2f74e264d') in 0.018066 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 60
+========================================================================
+Received Import Request.
+  Time since last request: 0.535911 seconds.
+  path: Assets/UnityTechnologies/HMITemplate/Editor/EditorImages/MultiScreenIcon.png
+  artifactKey: Guid(1ac86fc01798cc54181711c602ff669b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/UnityTechnologies/HMITemplate/Editor/EditorImages/MultiScreenIcon.png using Guid(1ac86fc01798cc54181711c602ff669b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '235c1c648d988297320549b8217ac19a') in 0.014546 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time since last request: 0.003514 seconds.
+  path: Assets/VRTemplateAssets/Sprites/Icons/Pause.png
+  artifactKey: Guid(5f4d26dedc364e74d880a7125d57119c) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/VRTemplateAssets/Sprites/Icons/Pause.png using Guid(5f4d26dedc364e74d880a7125d57119c) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '136a86489e5da39813c0247d4d9976e4') in 0.015122 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time since last request: 0.452423 seconds.
+  path: Assets/UnityTechnologies/HMITemplate/Sprites/IVI/NavigationBar/PersonIcon.png
+  artifactKey: Guid(f793e79bce15af5458d30997b0915ade) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/UnityTechnologies/HMITemplate/Sprites/IVI/NavigationBar/PersonIcon.png using Guid(f793e79bce15af5458d30997b0915ade) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '3118f706f6f45fd7f4eaad441c567cb5') in 0.037836 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 161
+========================================================================
+Received Import Request.
+  Time since last request: 0.427013 seconds.
+  path: Assets/UnityTechnologies/HMITemplate/Sprites/Shared/Play.tga
+  artifactKey: Guid(1538c982e4672854ba260e1a457b66c4) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/UnityTechnologies/HMITemplate/Sprites/Shared/Play.tga using Guid(1538c982e4672854ba260e1a457b66c4) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'fd76775819d2d57c39e5212dc8bccdf3') in 0.012693 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time since last request: 0.018061 seconds.
+  path: Assets/UnityTechnologies/HMITemplate/Sprites/IVI/MediaPlayer/PlayBtnSurroundingBox.png
+  artifactKey: Guid(cfd59f829d25d894abb8b2886b97faa9) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/UnityTechnologies/HMITemplate/Sprites/IVI/MediaPlayer/PlayBtnSurroundingBox.png using Guid(cfd59f829d25d894abb8b2886b97faa9) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'b719d85f6792e131fd5f61f2a6bea79e') in 0.039554 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 161
+========================================================================
+Received Import Request.
+  Time since last request: 0.346853 seconds.
+  path: Assets/UnityTechnologies/HMITemplate/Sprites/Cluster/Right/RadialProgressbarProgress.tga
+  artifactKey: Guid(13bb73048766b624ab6bea5a93a3d4a6) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/UnityTechnologies/HMITemplate/Sprites/Cluster/Right/RadialProgressbarProgress.tga using Guid(13bb73048766b624ab6bea5a93a3d4a6) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'cd3010c05bc8da5acdc13b517a801b91') in 0.013877 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time since last request: 0.437985 seconds.
+  path: Assets/UnityTechnologies/HMITemplate/Sprites/IVI/MediaPlayer/ReflectionBelowAlbum.png
+  artifactKey: Guid(3968156492ea7ab46ac0397f806ec640) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/UnityTechnologies/HMITemplate/Sprites/IVI/MediaPlayer/ReflectionBelowAlbum.png using Guid(3968156492ea7ab46ac0397f806ec640) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'f9434448d9bc47675c1f218718014d8e') in 0.036221 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 161
+========================================================================
+Received Import Request.
+  Time since last request: 0.363991 seconds.
+  path: Assets/VRTemplateAssets/Sprites/Icons/Rotate Left.png
+  artifactKey: Guid(ae2fef5f6398dd24caa6e6bb247b3d5c) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/VRTemplateAssets/Sprites/Icons/Rotate Left.png using Guid(ae2fef5f6398dd24caa6e6bb247b3d5c) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '1fe929f6f0556cf237864a4a3074ee4a') in 0.014571 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time since last request: 0.030686 seconds.
+  path: Assets/Samples/XR Interaction Toolkit/3.1.2/Starter Assets/DemoSceneAssets/Sprites/Round Radius 4 Outline.png
+  artifactKey: Guid(b7bad1260586fa746a0b67e930892936) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Samples/XR Interaction Toolkit/3.1.2/Starter Assets/DemoSceneAssets/Sprites/Round Radius 4 Outline.png using Guid(b7bad1260586fa746a0b67e930892936) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'b50e7e883260b656cc32105009327495') in 0.013137 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time since last request: 0.359349 seconds.
+  path: Assets/VRTemplateAssets/Sprites/UI/Round Radius 10 Outline.png
+  artifactKey: Guid(58bc8d49e10d1bc40813d8974b8b3a5c) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/VRTemplateAssets/Sprites/UI/Round Radius 10 Outline.png using Guid(58bc8d49e10d1bc40813d8974b8b3a5c) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'dc8b8c85b7e8165693bbc6f4efd75d78') in 0.012845 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time since last request: 0.315929 seconds.
+  path: Assets/SteamVR/InteractionSystem/Samples/BuggyBuddy/UI/BuggyUI/RPMCounterBorder.png
+  artifactKey: Guid(27916dbd53464474fbd89dc6b88228ab) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/SteamVR/InteractionSystem/Samples/BuggyBuddy/UI/BuggyUI/RPMCounterBorder.png using Guid(27916dbd53464474fbd89dc6b88228ab) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'a4182404879f0da8363dc427b0c5e6d4') in 0.012979 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time since last request: 0.075330 seconds.
+  path: Assets/Gizmos/ScreenSetup_ScriptableObject Icon.png
+  artifactKey: Guid(94b93f8f528835447b8a5a9edafbdab3) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Gizmos/ScreenSetup_ScriptableObject Icon.png using Guid(94b93f8f528835447b8a5a9edafbdab3) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'acf3585ad97ada5cc54464a3eaaa3f61') in 0.011527 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time since last request: 0.349236 seconds.
+  path: Assets/VRTemplateAssets/Sprites/Icons/Scroll Right.png
+  artifactKey: Guid(639b00403a9c1cf4884b495c00168283) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/VRTemplateAssets/Sprites/Icons/Scroll Right.png using Guid(639b00403a9c1cf4884b495c00168283) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '9a9c4d14aad421a14e6c1615a3165abc') in 0.014609 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time since last request: 0.038872 seconds.
+  path: Assets/UnityTechnologies/HMITemplate/Sprites/IVI/MediaPlayer/ScrubBar_Fill.png
+  artifactKey: Guid(023495c4eb3228d4dac3a27269b4f796) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/UnityTechnologies/HMITemplate/Sprites/IVI/MediaPlayer/ScrubBar_Fill.png using Guid(023495c4eb3228d4dac3a27269b4f796) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'dcae269b454dd7b6e01b3563540a3d17') in 0.037743 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 161
+========================================================================
+Received Import Request.
+  Time since last request: 0.289998 seconds.
+  path: Assets/UnityTechnologies/HMITemplate/Sprites/HVAC/SeatHeaterIcon_Right.png
+  artifactKey: Guid(d515b44d244685549a20123a0d0d7dc4) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/UnityTechnologies/HMITemplate/Sprites/HVAC/SeatHeaterIcon_Right.png using Guid(d515b44d244685549a20123a0d0d7dc4) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'a584b6b2293373dcd9aed8a4d48890e5') in 0.022686 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 60
+========================================================================
+Received Import Request.
+  Time since last request: 0.015632 seconds.
+  path: Assets/UnityTechnologies/HMITemplate/Sprites/HVAC/SeatTemp_Off.png
+  artifactKey: Guid(8a01e887dbe6b3a4bb59cd3d1dc5891a) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/UnityTechnologies/HMITemplate/Sprites/HVAC/SeatTemp_Off.png using Guid(8a01e887dbe6b3a4bb59cd3d1dc5891a) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '6ae69ce2ecda2a1e85b03fd2168308f5') in 0.020406 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 60
+========================================================================
+Received Import Request.
+  Time since last request: 0.369848 seconds.
+  path: Assets/UnityTechnologies/HMITemplate/Sprites/HVAC/SeatTemp_Stage3.png
+  artifactKey: Guid(79ab93f6e2da67e49b99f97ffb6ac614) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/UnityTechnologies/HMITemplate/Sprites/HVAC/SeatTemp_Stage3.png using Guid(79ab93f6e2da67e49b99f97ffb6ac614) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '96cc04e8dbd3062f9e2810996dff991e') in 0.020821 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 60
+========================================================================
+Received Import Request.
+  Time since last request: 0.665480 seconds.
+  path: Assets/UnityTechnologies/HMITemplate/Sprites/IVI/TopBar/Signal.png
+  artifactKey: Guid(9fedcd7c726f25541a81acfc7ec1eafc) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/UnityTechnologies/HMITemplate/Sprites/IVI/TopBar/Signal.png using Guid(9fedcd7c726f25541a81acfc7ec1eafc) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '0a6833a669777e8457ec723ceacc515d') in 0.036691 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 161
+========================================================================
+Received Import Request.
+  Time since last request: 0.659016 seconds.
+  path: Assets/UnityTechnologies/HMITemplate/Sprites/IVI/MediaPlayer/SkipIcons.png
+  artifactKey: Guid(6ea65b23f699eaa408b91b47d15e5bfb) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/UnityTechnologies/HMITemplate/Sprites/IVI/MediaPlayer/SkipIcons.png using Guid(6ea65b23f699eaa408b91b47d15e5bfb) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '867989b5ca1e32b9e79bbf8d5bf1aa59') in 0.035938 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 161
+========================================================================
+Received Import Request.
+  Time since last request: 0.016655 seconds.
+  path: Assets/UnityTechnologies/HMITemplate/Sprites/HVAC/SyncButton_ActivationLight.png
+  artifactKey: Guid(6201a2ce27965924d92c1aa32f0d8244) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/UnityTechnologies/HMITemplate/Sprites/HVAC/SyncButton_ActivationLight.png using Guid(6201a2ce27965924d92c1aa32f0d8244) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '44eb5043217b479e541d6d833eff7770') in 0.020628 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 60
+========================================================================
+Received Import Request.
+  Time since last request: 0.510816 seconds.
+  path: Assets/VRTemplateAssets/Sprites/Icons/Teleport.png
+  artifactKey: Guid(b398f58ecc9d0ac4c8de2c6e007b5c95) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/VRTemplateAssets/Sprites/Icons/Teleport.png using Guid(b398f58ecc9d0ac4c8de2c6e007b5c95) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '13fbcff800b4b7d0e131ad79376a21b8') in 0.013857 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time since last request: 0.013527 seconds.
+  path: Assets/UnityTechnologies/HMITemplate/Sprites/Shared/Map/textbackground.tga
+  artifactKey: Guid(bd6735b4d55982741ae18a9c34441190) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/UnityTechnologies/HMITemplate/Sprites/Shared/Map/textbackground.tga using Guid(bd6735b4d55982741ae18a9c34441190) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '33fe239ffbe53618018a91ff17b1f907') in 0.013874 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time since last request: 0.514181 seconds.
+  path: Assets/UnityTechnologies/HMITemplate/Sprites/IVI/VehicleScreen/UICheckboxBackground.png
+  artifactKey: Guid(b5b6080e0dae1de4d8c36c1b719ee470) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/UnityTechnologies/HMITemplate/Sprites/IVI/VehicleScreen/UICheckboxBackground.png using Guid(b5b6080e0dae1de4d8c36c1b719ee470) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '1fb55afebf3a31533862849b3e7d9ead') in 0.037032 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 161
+========================================================================
+Received Import Request.
+  Time since last request: 0.376857 seconds.
+  path: Assets/UnityTechnologies/HMITemplate/Sprites/IVI/VehicleScreen/UIRuler.png
+  artifactKey: Guid(856c2eec97e136b47924adc304feb2bf) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/UnityTechnologies/HMITemplate/Sprites/IVI/VehicleScreen/UIRuler.png using Guid(856c2eec97e136b47924adc304feb2bf) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'd4aa2f72666e1d3dc4ad078b8f580598') in 0.034550 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 161
+========================================================================
+Received Import Request.
+  Time since last request: 0.160735 seconds.
+  path: Assets/Gizmos/HMI/UI/Skins/Data/UISkinCarShaderData Icon.png
+  artifactKey: Guid(c90b131213243f54e91a0372eab842eb) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Gizmos/HMI/UI/Skins/Data/UISkinCarShaderData Icon.png using Guid(c90b131213243f54e91a0372eab842eb) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '006c49b652e875aaa41bc1ad720d0bae') in 0.006644 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time since last request: 0.364000 seconds.
+  path: Assets/Gizmos/HMI/UI/Skins/Data/UISkinColorPairsData Icon.png
+  artifactKey: Guid(18690e754894cb7478b66c6682cd0477) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Gizmos/HMI/UI/Skins/Data/UISkinColorPairsData Icon.png using Guid(18690e754894cb7478b66c6682cd0477) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'f62331adeb9529945875605b51123bd3') in 0.006881 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time since last request: 0.015096 seconds.
+  path: Assets/Gizmos/HMI/UI/Skins/Data/UISkinLaneData Icon.png
+  artifactKey: Guid(9d6df32cf631e544192f94489c4fe525) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Gizmos/HMI/UI/Skins/Data/UISkinLaneData Icon.png using Guid(9d6df32cf631e544192f94489c4fe525) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'f6cf00f4a496cf451645dbd8eff440d2') in 0.006325 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time since last request: 0.066389 seconds.
+  path: Assets/Gizmos/HMI/Units/Data/UnitConfiguration Icon.png
+  artifactKey: Guid(8962b7eeb4dcf634e8e918e3378eb23a) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Gizmos/HMI/Units/Data/UnitConfiguration Icon.png using Guid(8962b7eeb4dcf634e8e918e3378eb23a) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '67eac444394ea6fab9647fe45f53cb07') in 0.010992 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time since last request: 0.324021 seconds.
+  path: Assets/UnityTechnologies/HMITemplate/Sprites/IVI/VolumePopup/VolumePopuIcon_0.png
+  artifactKey: Guid(3ff9b9d8d6aa07545903576e6db8921e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/UnityTechnologies/HMITemplate/Sprites/IVI/VolumePopup/VolumePopuIcon_0.png using Guid(3ff9b9d8d6aa07545903576e6db8921e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '88a6a9d76f5c439bffdf8831db7fd3ad') in 0.037294 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 161
+========================================================================
+Received Import Request.
+  Time since last request: 0.324579 seconds.
+  path: Assets/UnityTechnologies/HMITemplate/Sprites/IVI/VolumePopup/VolumePopuIcon_3.png
+  artifactKey: Guid(e2cac1dd13804bc45a2ed14cf6146336) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/UnityTechnologies/HMITemplate/Sprites/IVI/VolumePopup/VolumePopuIcon_3.png using Guid(e2cac1dd13804bc45a2ed14cf6146336) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '8a1c33b3ac8dbf030f8ea0d595e8e3d4') in 0.036505 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 161
+========================================================================
+Received Import Request.
+  Time since last request: 0.000015 seconds.
+  path: Assets/VRTemplateAssets/Materials/Anchor Materials/White_Mixed_AO.png
+  artifactKey: Guid(61c3552c05bd1b842a62ef7c70a99944) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/VRTemplateAssets/Materials/Anchor Materials/White_Mixed_AO.png using Guid(61c3552c05bd1b842a62ef7c70a99944) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '4b167733add3f3175e6123e3af208f52') in 0.016683 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Prepare
+Begin MonoManager ReloadAssembly
+- Loaded All Assemblies, in  0.585 seconds
+Refreshing native plugins compatible for Editor in 27.10 ms, found 17 plugins.
+Native extension for WindowsStandalone target not found
+[Package Manager] Server::EnsureServerProcessIsRunning -- launch failed, reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] UpmClient::Send -- Unable to send message (not connected to UPM process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+System.Reflection.TargetInvocationException: Exception has been thrown by the target of an invocation. ---> System.NullReferenceException: Object reference not set to an instance of an object
+  at Unity.XR.Oculus.OculusLoader.AssetPathToAbsolutePath (System.String assetPath) [0x00040] in .\Library\PackageCache\com.unity.xr.oculus@4.2.0\Runtime\OculusLoader.cs:298 
+  at Unity.XR.Oculus.OculusLoader.EditorLoadOVRPlugin () [0x0008c] in .\Library\PackageCache\com.unity.xr.oculus@4.2.0\Runtime\OculusLoader.cs:283 
+  at (wrapper managed-to-native) System.Reflection.RuntimeMethodInfo.InternalInvoke(System.Reflection.RuntimeMethodInfo,object,object[],System.Exception&)
+  at System.Reflection.RuntimeMethodInfo.Invoke (System.Object obj, System.Reflection.BindingFlags invokeAttr, System.Reflection.Binder binder, System.Object[] parameters, System.Globalization.CultureInfo culture) [0x0006a] in <b11ba2a8fbf24f219f7cc98532a11304>:0 
+   --- End of inner exception stack trace ---
+  at System.Reflection.RuntimeMethodInfo.Invoke (System.Object obj, System.Reflection.BindingFlags invokeAttr, System.Reflection.Binder binder, System.Object[] parameters, System.Globalization.CultureInfo culture) [0x00083] in <b11ba2a8fbf24f219f7cc98532a11304>:0 
+  at System.Reflection.MethodBase.Invoke (System.Object obj, System.Object[] parameters) [0x00000] in <b11ba2a8fbf24f219f7cc98532a11304>:0 
+  at UnityEditor.EditorAssemblies.ProcessInitializeOnLoadMethodAttributes () [0x000a5] in <8a5cd56eb1bb450ba65aa5485166bfb3>:0 
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:LogError (object)
+UnityEditor.EditorAssemblies:ProcessInitializeOnLoadMethodAttributes ()
+
+Mono: successfully reloaded assembly
+[Package Manager] Server::EnsureServerProcessIsRunning -- launch failed, reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] UpmClient::Send -- Unable to send message (not connected to UPM process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+- Finished resetting the current domain, in  1.790 seconds
+Domain Reload Profiling: 2370ms
+	BeginReloadAssembly (162ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (4ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (44ms)
+	RebuildCommonClasses (26ms)
+	RebuildNativeTypeToScriptingClass (9ms)
+	initialDomainReloadingComplete (32ms)
+	LoadAllAssembliesAndSetupDomain (351ms)
+		LoadAssemblies (358ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (69ms)
+			TypeCache.Refresh (12ms)
+				TypeCache.ScanAssembly (2ms)
+			ScanForSourceGeneratedMonoScriptInfo (38ms)
+			ResolveRequiredComponents (17ms)
+	FinalizeReload (1790ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (694ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (5ms)
+			SetLoadedEditorAssemblies (3ms)
+			RefreshPlugins (0ms)
+			BeforeProcessingInitializeOnLoad (103ms)
+			ProcessInitializeOnLoadAttributes (441ms)
+			ProcessInitializeOnLoadMethodAttributes (133ms)
+			AfterProcessingInitializeOnLoad (8ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (13ms)
+Refreshing native plugins compatible for Editor in 47.58 ms, found 17 plugins.
+Preloading 1 native plugins for Editor in 0.15 ms.
+Unloading 7787 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 134 unused Assets / (2.2 MB). Loaded Objects now: 8630.
+Memory consumption went from 328.1 MB to 325.9 MB.
+Total: 8.179600 ms (FindLiveObjects: 0.933300 ms CreateObjectMapping: 0.513600 ms MarkObjects: 5.403100 ms  DeleteObjects: 1.328600 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+AssetImportParameters requested are different than current active one (requested -> active):
+  custom:container-demuxer-ogg: 62fdf1f143b41e24485cea50d1cbac27 -> 
+  custom:framework-win-MediaFoundation: 216162199b28c13a410421893ffa2e32 -> 
+  custom:container-muxer-webm: aa71ff27fc2769a1b78a27578f13a17b -> 
+  custom:video-decoder-webm-vp8: 9c59270c3fd7afecdb556c50c9e8de78 -> 
+  custom:SearchIndexIgnoredProperties: e643bd26f0fe6173181afceb89e7c659 -> 
+  custom:AudioImporter_EditorPlatform: d09bf68614088b80899f8185d706f6e7 -> 
+  custom:audio-decoder-ogg-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:audio-encoder-webm-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:video-codec-MediaFoundation-h265: 746d11721c4dcdbdad8f713fa42b33f4 -> 
+  custom:video-decoder-ogg-theora: a1e56fd34408186e4bbccfd4996cb3dc -> 
+  custom:CustomObjectIndexerAttribute: 72b91833f83ae208fae7752999fa3104 -> 
+  custom:container-demuxer-webm: 4f35f7cbe854078d1ac9338744f61a02 -> 
+  custom:scripting/monoscript/fileName/KeepPositionZero.cs: 0a1ff65cf8f9ec0d4fba976ce64d484b -> 
+  custom:video-encoder-webm-vp8: eb34c28f22e8b96e1ab97ce403110664 -> 
+========================================================================
+Received Prepare
+Begin MonoManager ReloadAssembly
+- Loaded All Assemblies, in  0.566 seconds
+Refreshing native plugins compatible for Editor in 25.66 ms, found 17 plugins.
+Native extension for WindowsStandalone target not found
+[Package Manager] Server::EnsureServerProcessIsRunning -- launch failed, reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] UpmClient::Send -- Unable to send message (not connected to UPM process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+System.Reflection.TargetInvocationException: Exception has been thrown by the target of an invocation. ---> System.NullReferenceException: Object reference not set to an instance of an object
+  at Unity.XR.Oculus.OculusLoader.AssetPathToAbsolutePath (System.String assetPath) [0x00040] in .\Library\PackageCache\com.unity.xr.oculus@4.2.0\Runtime\OculusLoader.cs:298 
+  at Unity.XR.Oculus.OculusLoader.EditorLoadOVRPlugin () [0x0008c] in .\Library\PackageCache\com.unity.xr.oculus@4.2.0\Runtime\OculusLoader.cs:283 
+  at (wrapper managed-to-native) System.Reflection.RuntimeMethodInfo.InternalInvoke(System.Reflection.RuntimeMethodInfo,object,object[],System.Exception&)
+  at System.Reflection.RuntimeMethodInfo.Invoke (System.Object obj, System.Reflection.BindingFlags invokeAttr, System.Reflection.Binder binder, System.Object[] parameters, System.Globalization.CultureInfo culture) [0x0006a] in <b11ba2a8fbf24f219f7cc98532a11304>:0 
+   --- End of inner exception stack trace ---
+  at System.Reflection.RuntimeMethodInfo.Invoke (System.Object obj, System.Reflection.BindingFlags invokeAttr, System.Reflection.Binder binder, System.Object[] parameters, System.Globalization.CultureInfo culture) [0x00083] in <b11ba2a8fbf24f219f7cc98532a11304>:0 
+  at System.Reflection.MethodBase.Invoke (System.Object obj, System.Object[] parameters) [0x00000] in <b11ba2a8fbf24f219f7cc98532a11304>:0 
+  at UnityEditor.EditorAssemblies.ProcessInitializeOnLoadMethodAttributes () [0x000a5] in <8a5cd56eb1bb450ba65aa5485166bfb3>:0 
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:LogError (object)
+UnityEditor.EditorAssemblies:ProcessInitializeOnLoadMethodAttributes ()
+
+Mono: successfully reloaded assembly
+[Package Manager] Server::EnsureServerProcessIsRunning -- launch failed, reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] UpmClient::Send -- Unable to send message (not connected to UPM process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+- Finished resetting the current domain, in  1.874 seconds
+Domain Reload Profiling: 2434ms
+	BeginReloadAssembly (166ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (6ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (47ms)
+	RebuildCommonClasses (29ms)
+	RebuildNativeTypeToScriptingClass (10ms)
+	initialDomainReloadingComplete (30ms)
+	LoadAllAssembliesAndSetupDomain (325ms)
+		LoadAssemblies (375ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (27ms)
+			TypeCache.Refresh (6ms)
+				TypeCache.ScanAssembly (0ms)
+			ScanForSourceGeneratedMonoScriptInfo (0ms)
+			ResolveRequiredComponents (19ms)
+	FinalizeReload (1875ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (747ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (7ms)
+			SetLoadedEditorAssemblies (3ms)
+			RefreshPlugins (0ms)
+			BeforeProcessingInitializeOnLoad (111ms)
+			ProcessInitializeOnLoadAttributes (494ms)
+			ProcessInitializeOnLoadMethodAttributes (124ms)
+			AfterProcessingInitializeOnLoad (8ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (21ms)
+Refreshing native plugins compatible for Editor in 41.58 ms, found 17 plugins.
+Preloading 1 native plugins for Editor in 0.16 ms.
+Unloading 7787 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 128 unused Assets / (2.2 MB). Loaded Objects now: 8635.
+Memory consumption went from 328.0 MB to 325.8 MB.
+Total: 8.230900 ms (FindLiveObjects: 1.125700 ms CreateObjectMapping: 0.550100 ms MarkObjects: 5.122100 ms  DeleteObjects: 1.432100 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+AssetImportParameters requested are different than current active one (requested -> active):
+  custom:container-demuxer-ogg: 62fdf1f143b41e24485cea50d1cbac27 -> 
+  custom:framework-win-MediaFoundation: 216162199b28c13a410421893ffa2e32 -> 
+  custom:container-muxer-webm: aa71ff27fc2769a1b78a27578f13a17b -> 
+  custom:video-decoder-webm-vp8: 9c59270c3fd7afecdb556c50c9e8de78 -> 
+  custom:SearchIndexIgnoredProperties: e643bd26f0fe6173181afceb89e7c659 -> 
+  custom:AudioImporter_EditorPlatform: d09bf68614088b80899f8185d706f6e7 -> 
+  custom:audio-decoder-ogg-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:audio-encoder-webm-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:video-codec-MediaFoundation-h265: 746d11721c4dcdbdad8f713fa42b33f4 -> 
+  custom:video-decoder-ogg-theora: a1e56fd34408186e4bbccfd4996cb3dc -> 
+  custom:CustomObjectIndexerAttribute: 72b91833f83ae208fae7752999fa3104 -> 
+  custom:container-demuxer-webm: 4f35f7cbe854078d1ac9338744f61a02 -> 
+  custom:scripting/monoscript/fileName/KeepPositionZero.cs: 0a1ff65cf8f9ec0d4fba976ce64d484b -> 
+  custom:video-encoder-webm-vp8: eb34c28f22e8b96e1ab97ce403110664 -> 
+========================================================================
+Received Import Request.
+  Time since last request: 1709.934693 seconds.
+  path: Assets/SteamVR/Models/vr_alien_hand.fbx
+  artifactKey: Guid(35bf13fffe3e1b54b9be7cf6d9808f97) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/SteamVR/Models/vr_alien_hand.fbx using Guid(35bf13fffe3e1b54b9be7cf6d9808f97) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '2b9968371d306d7589d5a4dddd6daede') in 0.303508 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 83
+========================================================================
+Received Import Request.
+  Time since last request: 0.000019 seconds.
+  path: Assets/SteamVR/InteractionSystem/Samples/BuggyBuddy/Buggy Controller.fbx
+  artifactKey: Guid(02842627faccabf418acf404c32f7b7a) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/SteamVR/InteractionSystem/Samples/BuggyBuddy/Buggy Controller.fbx using Guid(02842627faccabf418acf404c32f7b7a) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'e303fecf1b97a3359f1b1d5617a5664a') in 0.076219 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 53
+========================================================================
+Received Import Request.
+  Time since last request: 8.780552 seconds.
+  path: Assets/SteamVR/InteractionSystem/Samples/Materials/Bouncy.physicMaterial
+  artifactKey: Guid(2e81b378186c0ed4c98c04cfd4096914) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/SteamVR/InteractionSystem/Samples/Materials/Bouncy.physicMaterial using Guid(2e81b378186c0ed4c98c04cfd4096914) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '8d4b0bcc0af173eada44ed5e856f7284') in 0.001608 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000017 seconds.
+  path: Assets/VRTemplateAssets/Materials/Primitive/Interactables Bouncy.physicMaterial
+  artifactKey: Guid(590dbebc6f287b940ac52b3dfea3bfc1) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/VRTemplateAssets/Materials/Primitive/Interactables Bouncy.physicMaterial using Guid(590dbebc6f287b940ac52b3dfea3bfc1) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '6c3cb4d7ffe2fa022622bcfcdf6176e6') in 0.000918 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000016 seconds.
+  path: Assets/SteamVR/InteractionSystem/Samples/Squishy/SquishyBall.physicMaterial
+  artifactKey: Guid(f47bbda4aabe0b84495381b82f446a22) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/SteamVR/InteractionSystem/Samples/Squishy/SquishyBall.physicMaterial using Guid(f47bbda4aabe0b84495381b82f446a22) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '5d48b0f54dd972d8e0b0a7c8be7be68b') in 0.000839 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000265 seconds.
+  path: Assets/SteamVR/InteractionSystem/Samples/Materials/Walls.physicMaterial
+  artifactKey: Guid(0aa34d7d628bdb04082aa16112cc8fd1) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/SteamVR/InteractionSystem/Samples/Materials/Walls.physicMaterial using Guid(0aa34d7d628bdb04082aa16112cc8fd1) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '3403515c9bdfc12e1da6c4360b15d623') in 0.000886 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 192.656658 seconds.
+  path: Assets/EasyRoads3D/Resources/Materials/roundabouts/roundabout 2 lane.mat
+  artifactKey: Guid(55e19257e99adea4380d1160ee92af9f) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/EasyRoads3D/Resources/Materials/roundabouts/roundabout 2 lane.mat using Guid(55e19257e99adea4380d1160ee92af9f) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '3f8b2f0b7a8fcb1b3fe54dcb5fa5f624') in 0.032740 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 4
